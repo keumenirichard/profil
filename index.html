@@ -1,0 +1,701 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Albertini KEUMENI</title>
+    <!-- <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    /> -->
+    <link rel="stylesheet" href="styles.css" />
+      
+  </head>
+  
+  <body>
+    <!-- CURSOR -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- NAV -->
+    <nav id="navbar">
+      <a class="logo" href="#hero">
+        <div class="logo-icon">AK</div>
+        <div>
+          <div class="logo-text">Albertini KEUMENI</div>
+          <div class="logo-sub">Douala · Cameroun</div>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#apropos">À Propos</a></li>
+        <li><a href="#services">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#organisation">Parcours</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+        <!-- <li>
+          <button class="theme-toggle" ">
+           🌙☀️
+          </button>
+        </li> -->
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+      <button class="menu-close" id="menuClose">✕</button>
+      <a href="#apropos" onclick="closeMobile()">À Propos</a>
+      <a href="#services" onclick="closeMobile()">Compétences</a>
+      <a href="#projets" onclick="closeMobile()">Projets</a>
+      <a href="#organisation" onclick="closeMobile()">Parcours</a>
+      <a href="#contact" onclick="closeMobile()">Contact</a>
+    </div>
+
+    <!-- HERO -->
+    <section id="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-grid"></div>
+
+      <div class="hero-badge">Albertini KEUMENI</div>
+
+      <h1 class="hero">
+        DEVELOPPEUR
+        <span class="accent">Full-Stack</span>
+        <span class="thin">Data Scientist</span>
+      </h1>
+      <p class="hero-desc">
+        Passionné par la création d'applications web et mobile innovantes et
+        l'analyse de données pour résoudre des problèmes complexes.
+      </p>
+      <div class="hero-actions">
+        <a href="#services" class="btn-primary">Mes Projets</a>
+        <a href="#contact" class="btn-outline">Me Contacter</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num" data-target="2">0</div>
+          <div class="stat-label">Ans d'Expérience</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-target="8">0</div>
+          <div class="stat-label">Projets Réalisés</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-target="5">0</div>
+          <div class="stat-label">Technologies </div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-target="1">0</div>
+          <div class="stat-label">Clients satisfaires</div>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <div class="scroll-line"></div>
+        <div class="scroll-label">Découvrir</div>
+      </div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section id="apropos">
+      <div class="section-eyebrow">01 — A propos de moi</div>
+      <h2 class="section-title">Qui Suis-<br />je ?</h2>
+      <p class="section-sub">
+        Bonjour ! Je suis Albertini Keumeni, développeur passionné avec une expertise 
+                                            en développement web et mobile. Mon parcours m'a permis de maîtriser les 
+                                            technologies modernes comme React, Node.js, et React Native.
+      </p>
+
+      <div class="apropos-grid">
+        <div class="apropos-visual reveal">
+          <div class="apropos-card">
+            <div class="card-year">1</div>
+            <div class="card-title">Developpement Frontend</div>
+            <div class="card-text">
+              Passionné par la création d'applications web et mobile innovantes
+              et l'analyse de données pour résoudre des problèmes complexes.
+            </div>
+          </div>
+           <div class="apropos-card">
+            <div class="card-year">2</div>
+            <div class="card-title">Developpement Backend</div>
+            <div class="card-text">
+              Je suis developpeur backend pas très expérimenté.
+            </div>
+          </div>
+           <div class="apropos-card">
+            <div class="card-year">3</div>
+            <div class="card-title">Data Scientist</div>
+            <div class="card-text">
+              Passionné par la création d'applications web et mobile innovantes
+              et l'analyse de données pour résoudre des problèmes complexes.
+            </div>
+          </div>
+          
+          </div>
+        </div>
+
+        <div class="reveal" style="transition-delay: 0.15s;  margin-top: 20px;">
+          <div class="section-eyebrow" style="margin-top: 0">Ma Mission</div>
+          
+          <p
+            style="
+              color: var(--gray);
+              font-size: 15px;
+              line-height: 1.7;
+              margin-bottom: 24px;
+             
+            "
+          >
+            
+          </p>
+          <ul class="mission-list">
+            <li>
+              Conception et développement d'applications web full-stack modernes
+              avec React, Django et des API REST robustes
+            </li>
+            <li>
+              Modélisation de bases de données (Merise, SQL) et architecture
+              de systèmes d'information
+            </li>
+            <li>
+              Développement mobile avec Kotlin pour des applications Android
+              performantes
+            </li>
+            <li>
+              Analyse de données et machine learning avec Python, Pandas et
+              Scikit-learn
+            </li>
+            <li>
+              Rédaction de documentation technique et participation à des
+              projets logiciels en équipe
+            </li>
+            <li>
+              Veille technologique continue et apprentissage autodidacte de
+              nouvelles technologies
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="section-eyebrow">02 — Compétences</div>
+      <h2 class="section-title">Technologies que je maitrise</h2>
+      <p class="section-sub">
+        Les technologies et outils que j'utilise pour concevoir des solutions
+        numériques modernes et performantes.
+      </p>
+
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <span class="service-icon">🎨</span>
+          <div class="service-num">01</div>
+          <div class="service-name">Frontend</div>
+          <div class="service-desc">
+            Création d'interfaces utilisateur modernes et responsives avec
+            React.js (TypeScript), Next.js et Tailwind CSS. Maîtrise des
+            composants, hooks, et librairies de visualisation comme Recharts.
+          </div>
+          <div class="service-tags">
+            <span class="tag">React.js</span>
+            <span class="tag">Next.js</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">HTML5/CSS</span>
+            <span class="tag">TypeScript</span>
+          </div>
+        </div>
+        <div class="service-card reveal" style="transition-delay: 0.1s">
+          <span class="service-icon">⚙️</span>
+          <div class="service-num">02</div>
+          <div class="service-name">Backend</div>
+          <div class="service-desc">
+            Développement d'API REST avec Django REST Framework, gestion de
+            l'authentification JWT, contrôle d'accès basé sur les rôles et
+            modélisation de bases de données MySQL/MariaDB.
+          </div>
+          <div class="service-tags">
+            <span class="tag">Django</span>
+            <span class="tag">MySQL</span>
+            
+          </div>
+        </div>
+        <div class="service-card reveal" style="transition-delay: 0.2s">
+          <span class="service-icon">📱</span>
+          <div class="service-num">03</div>
+          <div class="service-name">Mobile</div>
+          <div class="service-desc">
+            Développement d'applications Android natives en Kotlin. Conception
+            d'interfaces mobiles fluides et intégration d'API pour des
+            expériences utilisateur optimisées sur mobile.
+          </div>
+          <div class="service-tags">
+            <span class="tag">Kotlin</span>
+          
+          </div>
+        </div>
+        <div class="service-card reveal" style="transition-delay: 0.3s">
+          <span class="service-icon">📊</span>
+          <div class="service-num">04</div>
+          <div class="service-name">Data Science</div>
+          <div class="service-desc">
+            Analyse de données, visualisation et modélisation prédictive avec
+            Python. Utilisation de Pandas, NumPy, Scikit-learn et Matplotlib
+            pour extraire des insights pertinents des données.
+          </div>
+          <div class="service-tags">
+            <span class="tag">Python</span>
+            <span class="tag">Pandas</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">Scikit-learn</span>
+            <span class="tag">Jupyter</span>
+            <span class="tag">Matplotlib</span>
+          </div>
+        </div>
+       
+       
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projets">
+      <div class="section-eyebrow">03 — Projets</div>
+      <h2 class="section-title">Projets<br />Réalisés</h2>
+      <p class="section-sub">
+        Quelques réalisations dont je suis fier
+      </p>
+
+      <div class="projets-grid">
+        <div class="projet-card reveal">
+          <div class="projet-header">
+            <span class="projet-icon">🏢</span>
+            <span class="projet-sector">Full-Stack Web</span>
+          </div>
+          <div class="projet-body">
+            <div class="projet-name">Business Consulting — Gestion Opérationnelle</div>
+            <div class="projet-desc">
+              Application web full-stack pour une entreprise de climatisation et chambres froides. 
+              Authentification JWT, RBAC à 6 niveaux, dashboards Recharts, gestion des interventions et du stock.
+            </div>
+            <div class="projet-location">🛠️ Django REST · React.js (TS) · MySQL · Tailwind</div>
+          </div>
+        </div>
+        <div class="projet-card reveal" style="transition-delay: 0.1s">
+          <div class="projet-header">
+            <span class="projet-icon">🌱</span>
+            <span class="projet-sector">IA / ML</span>
+          </div>
+          <div class="projet-body">
+            <div class="projet-name">Agri-BOT</div>
+            <div class="projet-desc">
+              Application destinnée aux agriculteurs pour etudier les types de cultures pour un sol en fonction de ses paramètres. Projet académique sous Pr Moskolai.
+            </div>
+            <div class="projet-location">🛠️ Python · NLP · Intelligence Artificielle</div>
+          </div>
+        </div>
+        <div class="projet-card reveal" style="transition-delay: 0.2s">
+          <div class="projet-header">
+            <span class="projet-icon">🏫</span>
+            <span class="projet-sector">Génie Logiciel</span>
+          </div>
+          <div class="projet-body">
+            <div class="projet-name">Application Ecommerce</div>
+            <div class="projet-desc">
+              Conception d'un système d'une application ecommerce
+              avec modélisation Merise (MCD/MLD), architecture Django + React + MySQL.
+            </div>
+            <div class="projet-location">🛠️ Django · React · MySQL · Merise</div>
+          </div>
+        </div>
+        <div class="projet-card reveal" style="transition-delay: 0.3s">
+          <div class="projet-header">
+            <span class="projet-icon">📋</span>
+            <span class="projet-sector">Modèle en V</span>
+          </div>
+          <div class="projet-body">
+            <div class="projet-name">SGC — Système de Gestion des Contacts</div>
+            <div class="projet-desc">
+              Projet de groupe appliquant le cycle en V : cahier des charges, spécifications 
+              fonctionnelles, architecture, plans de tests et recette utilisateur (UAT). Encadré par M. Kevin Fonkoua.
+            </div>
+            <div class="projet-location">🛠️ Génie Logiciel · Documentation · Tests</div>
+          </div>
+        </div>
+        <div class="projet-card reveal" style="transition-delay: 0.4s">
+          <div class="projet-header">
+            <span class="projet-icon">📊</span>
+            <span class="projet-sector">Algorithmique</span>
+          </div>
+          <div class="projet-body">
+            <div class="projet-name">Algorithme du Simplexe Révisé</div>
+            <div class="projet-desc">
+              Implémentation et documentation complète du Simplexe Révisé et de la forme 
+              produit de l'inverse (INF316 — Programmation Linéaire).
+            </div>
+            <div class="projet-location">🛠️ Python · Recherche Opérationnelle · LaTeX</div>
+          </div>
+        </div>
+        <div class="projet-card reveal" style="transition-delay: 0.5s">
+          <div class="projet-header">
+            <span class="projet-icon">🖥️</span>
+            <span class="projet-sector">Systèmes</span>
+          </div>
+          <div class="projet-body">
+            <div class="projet-name">TP Systèmes d'Exploitation</div>
+            <div class="projet-desc">
+              Travaux pratiques sur les algorithmes d'ordonnancement, synchronisation, 
+              IPC et scripting shell (INF326 — Systèmes d'Exploitation).
+            </div>
+            <div class="projet-location">🛠️ C · Shell · Linux · Scheduling</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FORMATION-->
+    <section id="organisation">
+      <div class="section-eyebrow" style="justify-content: center">
+        04 — Parcours Académique
+      </div>
+      <h2 class="section-title" style="text-align:center">Formation<br /><em>Scolaire</em></h2>
+      <p class="section-sub" style="margin: 0 auto 60px; text-align: center">
+        Un parcours scientifique solide, des premières bases en mathématiques 
+        jusqu'à la spécialisation en développement logiciel.
+      </p>
+
+      <div class="tl-wrapper reveal">
+
+        <!-- PROBATOIRE -->
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-year">2020</div>
+          <div class="tl-card">
+            <div class="tl-institution">Lycée — Cameroun</div>
+            <div class="tl-degree">BEPC </div>
+            <p class="tl-desc">
+              Premier diplôme officiel du cycle secondaire, attestant des acquis 
+              en mathématiques, en informatique, en physique-chimie-technologie et sciences de la vie. Validation
+              de la première partie du Baccalauréat.
+            </p>
+            <div class="tl-tags">
+              <span class="tl-tag">Mathématiques</span>
+              <span class="tl-tag">Physique-Chimie-Technologique</span>
+              <span class="tl-tag">Informatique</span>
+              <span class="tl-tag">Série C</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- BAC -->
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-year">2023</div>
+          <div class="tl-card">
+            <div class="tl-institution">Lycée — Cameroun</div>
+            <div class="tl-degree">Baccalauréat Scientifique (Série C)</div>
+            <p class="tl-desc">
+              Obtention du Baccalauréat en série scientifique, avec une solide formation 
+              en mathématiques et sciences exactes. Ce diplôme constitue le socle 
+              analytique et logique de mon parcours en informatique.
+            </p>
+            <div class="tl-tags">
+              <span class="tl-tag">Mathématiques</span>
+              <span class="tl-tag">Physique</span>
+              <span class="tl-tag">Chimie</span>
+              <span class="tl-tag">Bac C</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- BTS / BAC+2 -->
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-year">2024 – 2025</div>
+          <div class="tl-card">
+            <div class="tl-institution">Université de Douala</div>
+            <div class="tl-degree">Bac +2 en Informatique</div>
+            <p class="tl-desc">
+              Formation de deux ans en informatique, couvrant les 
+              fondamentaux de la programmation, des bases de données, des réseaux 
+              et du développement web. Premier contact concret avec les 
+              environnements professionnels du numérique.
+            </p>
+            <div class="tl-tags">
+              <span class="tl-tag">Programmation</span>
+              <span class="tl-tag">Bases de Données</span>
+              <span class="tl-tag">Réseaux</span>
+              <span class="tl-tag">Développement Web</span>
+              <span class="tl-tag">Algorithmique</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- LICENCE EN COURS -->
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-year">2025 – Présent</div>
+          <div class="tl-card">
+            <div class="tl-institution">Université de Douala — Faculté des Sciences</div>
+            <div class="tl-degree">Licence en Mathématiques &amp; Informatique — Spécialité DAP</div>
+            <p class="tl-desc">
+              Formation avancée en informatique appliquée, couvrant les systèmes d'exploitation, le génie logiciel et les architectures de systèmes
+              d'information. Travaux pratiques en groupe sur des projets logiciels encadrés.
+            </p>
+            <div class="tl-tags">
+              <span class="tl-tag highlight">En cours</span>
+              <span class="tl-tag">INF326 – Systèmes d'Exploitation</span>
+              <span class="tl-tag">Génie Logiciel</span>
+              <span class="tl-tag">BDD</span>
+              <span class="tl-tag">Réseaux</span>
+            </div>
+            <span class="tl-mention">Année académique 2025/2026</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="section-eyebrow">05 — Travaillons Ensemble</div>
+      <h2 class="section-title">Contactez-<br />Moi</h2>
+      <p class="section-sub">
+        Parlez-moi de votre projet. Je vous répond dans les plus
+        brefs délais.
+      </p>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="contact-icon-wrap">📍</div>
+            <div>
+              <div class="contact-label">Adresse</div>
+              <div class="contact-value">
+                PK 19<br /> Douala, Cameroun
+              </div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon-wrap">📞</div>
+            <div>
+              <div class="contact-label">Téléphone</div>
+              <div class="contact-value">+237 656 848 385</div>
+            </div>
+          </div>
+            <div class="contact-item">
+              
+            <div class="contact-icon-wrap">✉️</div>
+            <div>
+               <div class="contact-label">Email</div>
+              <div class="contact-value">keumeni.albertini@groupe-tache.com</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon-wrap">⏰</div>
+            <div>
+              <div class="contact-label">Disponibilité</div>
+              <div class="contact-value">Lundi – Vendredi, 8h – 17h</div>
+            </div>
+          </div>
+
+          <div
+            style="
+              background: rgba(0, 188, 212, 0.06);
+              border: 1px solid rgba(0, 188, 212, 0.15);
+              border-radius: 12px;
+              padding: 28px;
+              margin-top: 8px;
+            "
+          >
+            <div
+              style="
+                font-family: var(--font-mono);
+                font-size: 10px;
+                letter-spacing: 2px;
+                text-transform: uppercase;
+                color: var(--arctic);
+                margin-bottom: 12px;
+              "
+            >
+              Disponibilité & Mobilité
+            </div>
+            <div style="color: var(--gray); font-size: 14px; line-height: 1.7">
+              Disponible pour des collaborations, projets académiques ou 
+              opportunités professionnelles à Douala et en télétravail sur tout le territoire.
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal" style="transition-delay: 0.15s">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nom">Nom Complet</label>
+                <input type="text" id="nom" placeholder="Votre nom" required />
+              </div>
+              <div class="form-group">
+                <label for="tel">Téléphone</label>
+                <input type="tel" id="tel" placeholder="+237 6XX XXX XXX" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="votre@email.com" />
+            </div>
+            <div class="form-group">
+              <label for="service">Domaine d'Intérêt</label>
+              <select id="service">
+                <option value="">-- Sélectionnez un domaine --</option>
+                <option>Développement Web (Frontend / Backend)</option>
+                <option>Application Mobile (Android)</option>
+                <option>Data Science / Machine Learning</option>
+                <option>Conception de Base de Données</option>
+                <option>Génie Logiciel / Architecture</option>
+                <option>Projet Académique / Encadrement</option>
+                <option>Autre</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Description du Projet</label>
+              <textarea
+                id="message"
+                placeholder="Décrivez votre projet, demande ou opportunité..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Envoyer le Message</button>
+          </form>
+          <div class="form-success" id="formSuccess">
+            ✓ &nbsp; Message envoyé ! Nous vous contacterons très bientôt.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-brand">
+        <div
+          class="logo-text"
+          style="
+            font-family: var(--font-display);
+            font-size: 20px;
+            color: var(--white);
+            letter-spacing: 2px;
+          "
+        >
+          Albertini KEUMENI
+        </div>
+        <div class="footer-copy">
+          © 2026 Albertini KEUMENI · Douala, Cameroun · Tous droits
+          réservés
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#apropos">À Propos</a>
+        <a href="#services">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-badge">Sanchez Sarl</div>
+    </footer>
+
+    <script>
+      // ===== CURSOR =====
+      const cursor = document.getElementById("cursor");
+      const ring = document.getElementById("cursorRing");
+      let mx = 0,
+        my = 0,
+        rx = 0,
+        ry = 0;
+      document.addEventListener("mousemove", (e) => {
+        mx = e.clientX;
+        my = e.clientY;
+      });
+      function animCursor() {
+        if (cursor) {
+          cursor.style.transform = `translate(${mx - 6}px, ${my - 6}px)`;
+        }
+        rx += (mx - rx) * 0.12;
+        ry += (my - ry) * 0.12;
+        if (ring) {
+          ring.style.transform = `translate(${rx - 19}px, ${ry - 19}px)`;
+        }
+        requestAnimationFrame(animCursor);
+      }
+      animCursor();
+
+      // ===== NAVBAR SCROLL =====
+      const navbar = document.getElementById("navbar");
+      window.addEventListener("scroll", () => {
+        navbar.classList.toggle("scrolled", window.scrollY > 50);
+      });
+
+      // ===== MOBILE MENU =====
+      document.getElementById("hamburger").addEventListener("click", () => {
+        document.getElementById("mobileMenu").classList.add("open");
+      });
+      document
+        .getElementById("menuClose")
+        .addEventListener("click", closeMobile);
+      function closeMobile() {
+        document.getElementById("mobileMenu").classList.remove("open");
+      }
+
+      // ===== COUNTER ANIMATION =====
+      function animateCounters() {
+        document.querySelectorAll("[data-target]").forEach((el) => {
+          const target = parseInt(el.dataset.target);
+          let current = 0;
+          const step = target / 50;
+          const timer = setInterval(() => {
+            current += step;
+            if (current >= target) {
+              el.textContent = target + (target > 4 ? "+" : "");
+              clearInterval(timer);
+            } else {
+              el.textContent = Math.floor(current);
+            }
+          }, 30);
+        });
+      }
+      let countersStarted = false;
+      const heroObserver = new IntersectionObserver((entries) => {
+        if (entries[0].isIntersecting && !countersStarted) {
+          countersStarted = true;
+          setTimeout(animateCounters, 400);
+        }
+      });
+      heroObserver.observe(document.getElementById("hero"));
+
+      // ===== SCROLL REVEAL =====
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add("visible");
+            }
+          });
+        },
+        { threshold: 0.12 },
+      );
+      document
+        .querySelectorAll(".reveal")
+        .forEach((el) => revealObserver.observe(el));
+
+      // ===== FORM SUBMIT =====
+      document
+        .getElementById("contactForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          this.style.display = "none";
+          document.getElementById("formSuccess").style.display = "block";
+        });
+    </script>
+  </body>
+</html>
